@@ -1,0 +1,1 @@
+"""Meeting-minute service tests."""
